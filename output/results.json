@@ -1,0 +1,258 @@
+{
+ "Q1": {
+  "map_units_total": 133,
+  "map_units_with_value": 126,
+  "districts_fewer_than_50_hh": 7,
+  "districts_share_exactly_zero": 43,
+  "districts_missing_remit_values_dropped": 19,
+  "fewer_than_50_list": [
+   [
+    "Awaran",
+    46
+   ],
+   [
+    "Duki",
+    37
+   ],
+   [
+    "Gwadar",
+    49
+   ],
+   [
+    "Kohlu",
+    44
+   ],
+   [
+    "Lasbela",
+    43
+   ],
+   [
+    "Shaheed Sikandar Abad",
+    37
+   ],
+   [
+    "Sherani",
+    26
+   ]
+  ]
+ },
+ "Q2": {
+  "quantile_edges": [
+   0.0,
+   0.0,
+   0.771,
+   3.619,
+   9.57,
+   37.683
+  ],
+  "quantile_class_counts": [
+   43,
+   8,
+   25,
+   25,
+   25
+  ],
+  "pandas_qcut_error": "Bin edges must be unique: Index([               0.0,                0.0, 0.7711883163214864,\n        3.619116025321931,   9.56970429581413,  37.68326908978288],\n      dtype='float64').\nYou can drop duplicate edges by setting the 'duplicates' kwarg",
+  "n_zero": 43,
+  "share_zero_pct_of_districts": 34.1,
+  "own_upper_bounds": [
+   0.0,
+   2.0,
+   5.0,
+   10.0,
+   37.683
+  ],
+  "own_class_counts": [
+   43,
+   21,
+   17,
+   20,
+   25
+  ],
+  "jenks_upper_bounds": [
+   2.746,
+   8.39,
+   15.844,
+   25.892,
+   37.683
+  ],
+  "jenks_class_counts": [
+   71,
+   28,
+   16,
+   6,
+   5
+  ],
+  "jenks_min": 0.0
+ },
+ "Q3": {
+  "province_shares": {
+   "Khyber Pakhtunkhwa": 12.7,
+   "Punjab (incl. Islamabad)": 5.6,
+   "Sindh": 0.3,
+   "Balochistan": 0.4
+  },
+  "province_shares_unrounded": {
+   "Khyber Pakhtunkhwa": 12.67691023030621,
+   "Punjab (incl. Islamabad)": 5.59526730440363,
+   "Sindh": 0.2884429806262391,
+   "Balochistan": 0.39993149404684863
+  },
+  "largest_gaps": [
+   [
+    "Hangu",
+    "Khyber Pakhtunkhwa",
+    37.68,
+    12.68,
+    25.01,
+    87.0
+   ],
+   [
+    "Gujrat",
+    "Punjab",
+    29.08,
+    5.6,
+    23.48,
+    255.0
+   ],
+   [
+    "Kurram",
+    "Khyber Pakhtunkhwa",
+    36.11,
+    12.68,
+    23.43,
+    65.0
+   ],
+   [
+    "Swat",
+    "Khyber Pakhtunkhwa",
+    30.02,
+    12.68,
+    17.35,
+    132.0
+   ],
+   [
+    "Lower Dir",
+    "Khyber Pakhtunkhwa",
+    27.75,
+    12.68,
+    15.08,
+    170.0
+   ],
+   [
+    "Bunair",
+    "Khyber Pakhtunkhwa",
+    25.89,
+    12.68,
+    13.21,
+    78.0
+   ],
+   [
+    "North Waziristan",
+    "Khyber Pakhtunkhwa",
+    23.79,
+    12.68,
+    11.11,
+    74.0
+   ],
+   [
+    "Lakki Marwat",
+    "Khyber Pakhtunkhwa",
+    1.8,
+    12.68,
+    -10.88,
+    73.0
+   ]
+  ],
+  "districts_per_province_range": {
+   "Khyber Pakhtunkhwa": [
+    1.8,
+    37.7,
+    0,
+    32
+   ],
+   "Punjab (incl. Islamabad)": [
+    0.5,
+    29.1,
+    0,
+    37
+   ],
+   "Sindh": [
+    0.0,
+    2.0,
+    21,
+    29
+   ],
+   "Balochistan": [
+    0.0,
+    2.3,
+    22,
+    28
+   ]
+  }
+ },
+ "Q4": {
+  "k": 80,
+  "dist_code": 311,
+  "pslm_name": "karachi west",
+  "map_name": "Karachi West",
+  "share_pct": 0.0,
+  "n_households": 261,
+  "jenks_class": 1,
+  "own_class": 1,
+  "n_receiving_in_file": 0,
+  "n_psu": 82,
+  "rule_of_three_upper_95_pct": 1.15
+ },
+ "Q5": {
+  "n_ci_includes_zero_or_lt1": 70,
+  "median_ci_width_pp": 7.1,
+  "widest_ci": [
+   [
+    "Hangu",
+    87,
+    37.7,
+    24.0,
+    53.6
+   ],
+   [
+    "North Waziristan",
+    74,
+    23.8,
+    12.8,
+    39.8
+   ],
+   [
+    "Kurram",
+    65,
+    36.1,
+    25.2,
+    48.6
+   ],
+   [
+    "Orakzai",
+    52,
+    18.6,
+    9.7,
+    32.7
+   ],
+   [
+    "Sherani",
+    26,
+    0.0,
+    0.0,
+    20.7
+   ]
+  ],
+  "n_zero_with_upper_above_5": 22,
+  "n_lt50_upper_widths": [
+   13.6,
+   9.6,
+   11.1,
+   8.4,
+   9.7,
+   9.8,
+   20.7
+  ]
+ }
+}
