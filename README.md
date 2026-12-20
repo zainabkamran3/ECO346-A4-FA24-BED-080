@@ -50,4 +50,34 @@ My map gives the 43 districts with no reported remittances a class of their own,
 **3.1 Weighted provincial shares** (Islamabad grouped with Punjab):
 Khyber Pakhtunkhwa **12.7%**, Punjab **5.6%**, Sindh **0.3%**, Balochistan **0.4%**.
 
-**3.2**
+**3.2** `figures/q3_province_vs_district.svg`: province map beside the district map, same classes and colours.
+
+**3.3 What the province map hides (max 80 words)**
+
+A province average hides how unevenly remittances are spread inside it. Punjab's 5.6% suggests one level, yet Gujrat reaches 29.1% while the lowest Punjab districts are under 1%. Khyber Pakhtunkhwa's 12.7% covers Hangu at 37.7% and Lakki Marwat at only 1.8%. In Sindh, 21 of 29 districts show exactly zero, so its 0.3% describes almost nowhere in particular. Gujrat, Hangu and Lakki Marwat are all misrepresented.
+
+## Question 4. Focus district
+
+k = ((80 - 1) mod 126) + 1 = 80, the 80th row of `pslm2019_district_codes.csv`: **Karachi West** (dist_code 311).
+
+| Share | Households in file | Fisher-Jenks class |
+|---|---|---|
+| **0.0%** | **261** | **1** (lowest) |
+
+**4.2 Does a zero mean no household receives money from abroad? (max 80 words)**
+
+No. A zero only means that none of the 261 sampled households in Karachi West reported foreign remittances. Some households in the district may still receive money abroad and simply not be in the sample. With 261 households, the true share is probably below about 1%, so Karachi West likely has very little, but I cannot say none. Its class 1 (the lowest) is therefore a safe reading.
+
+## Question 5. Critique and redesign
+
+Weaknesses of the Fisher-Jenks map (Chapter 7 checklist):
+
+1. **Classification.** One class mixes 71 districts, including the 43 zeros, while the top two classes hold only 11 districts driven by a few outliers. The breaks (2.746, 8.390, ...) are data-dependent and hard to explain or compare.
+2. **Sample sizes.** Every district is drawn with the same certainty although some rest on 26 to 49 households; a zero from 26 households looks as solid as a zero from 261.
+3. **Area against people and missing data.** Large, thinly populated Balochistan districts dominate the visual weight, and the big gray unsurveyed areas look like missing information rather than a survey gap.
+
+Most serious: the second (uncertainty is invisible). Redesign: `figures/q5_redesign_intervals.svg`, a ranked interval plot with 95% Wilson intervals (Kish effective sample size), small samples in red.
+
+**Explanation (max 150 words)**
+
+The redesign is an interval plot: each district's share with a 95% interval, sorted within province, small samples in red. It shows what the map hides, which is uncertainty. 70 of 126 districts have an interval reaching below 1%, the median interval is 7.1 points wide, and 22 zero-share districts could plausibly be above 5%. Many class differences on the map are therefore not statistically meaningful, and Sherani (26 households) cannot be told apart from a district at 20%. It gives up geography: the clustering of high shares in the north, and neighbours' patterns, are no longer visible. It is also harder to read at 126 rows, and my intervals ignore PSU clustering, so they are too narrow.
