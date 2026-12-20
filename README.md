@@ -78,6 +78,6 @@ Weaknesses of the Fisher-Jenks map (Chapter 7 checklist):
 
 Most serious: the second (uncertainty is invisible). Redesign: `figures/q5_redesign_intervals.svg`, a ranked interval plot with 95% Wilson intervals (Kish effective sample size), small samples in red.
 
-**Explanation (max 150 words)**
+
 
 The redesign is an interval plot: each district's share with a 95% interval, sorted within province, small samples in red. It shows what the map hides, which is uncertainty. 70 of 126 districts have an interval reaching below 1%, the median interval is 7.1 points wide, and 22 zero-share districts could plausibly be above 5%. Many class differences on the map are therefore not statistically meaningful, and Sherani (26 households) cannot be told apart from a district at 20%. It gives up geography: the clustering of high shares in the north, and neighbours' patterns, are no longer visible. It is also harder to read at 126 rows, and my intervals ignore PSU clustering, so they are too narrow.
